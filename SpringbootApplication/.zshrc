@@ -1,0 +1,1 @@
+export JAVA_HOME="/Library/Java/JavaVirtualMachines/corretto-11.0.23/Contents/Home"
